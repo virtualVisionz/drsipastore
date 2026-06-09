@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TrendoraX Minimalist Living: Explore curated high-end desk setups, workspace objects, and timeless home decor. Fast shipping, premium materials, and absolute functional simplicity.">
+  <title>TrendoraX — Premium Minimalist Workspace Objects & Home Decor</title>
+  
+  <!-- SEO & OpenGraph metadata -->
+  <meta property="og:title" content="TrendoraX — Premium Minimalist Workspace Objects">
+  <meta property="og:description" content="Curated workspace accessories designed for functional simplicity. Elevate your everyday workflows.">
+  <meta property="og:type" content="website">
+  
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Premium Header -->
+  <header class="header" id="main-header">
+    <div class="container header__container">
+      <a href="#/" class="logo" id="header-logo-link" aria-label="TrendoraX Homepage">TRENDORAX</a>
+      
+      <nav class="nav" id="header-nav-menu" aria-label="Main Navigation">
+        <a href="#/" class="nav__link nav__link--active" id="nav-link-home">Home</a>
+        <a href="#/catalog" class="nav__link" id="nav-link-catalog">Shop All</a>
+      </nav>
+      
+      <div class="header__actions">
+        <button class="btn-cart-trigger" id="cart-trigger-btn" aria-label="Open Shopping Cart">
+          <!-- Cart Icon SVG -->
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-bag"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="btn-cart-trigger__badge" id="cart-badge-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Dynamic SPA Main Container -->
+  <main id="app" class="animate-fade-in" aria-live="polite">
+    <!-- Dynamic page templates will be rendered here by app.js -->
+  </main>
+
+  <!-- Slide-out Cart Drawer Overlay -->
+  <div class="cart-drawer-overlay" id="cart-drawer-overlay" aria-hidden="true">
+    <div class="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+      <div class="cart-drawer__header">
+        <h2 class="cart-drawer__title" id="cart-title">Your Cart</h2>
+        <button class="btn-cart-close" id="cart-close-btn" aria-label="Close Cart">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+      
+      <!-- Cart Items List -->
+      <div class="cart-drawer__items" id="cart-drawer-items-list">
+        <!-- Rendered by app.js -->
+      </div>
+      
+      <!-- Cart Drawer Footer (Prices & Checkout Button) -->
+      <div class="cart-drawer__footer" id="cart-drawer-checkout-footer">
+        <div class="cart-totals">
+          <div class="cart-total-line">
+            <span>Subtotal</span>
+            <span id="cart-total-subtotal">$0.00</span>
+          </div>
+          <div class="cart-total-line">
+            <span>Shipping</span>
+            <span id="cart-total-shipping">Calculated next</span>
+          </div>
+          <div class="cart-total-line cart-total-line--grand">
+            <span>Total</span>
+            <span id="cart-total-grand">$0.00</span>
+          </div>
+        </div>
+        <button class="btn btn--primary" id="cart-checkout-btn" style="width: 100%;">
+          Proceed to Checkout
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer" id="main-footer">
+    <div class="container footer__grid">
+      <div class="footer__col-brand">
+        <div class="logo">TRENDORAX</div>
+        <p class="footer__brand-text">Crafting tactile products for modern workspaces and minimalist homes. Designed for quiet concentration and functional elegance.</p>
+      </div>
+      <div>
+        <h3 class="footer__col-title">Shop</h3>
+        <ul class="footer__links">
+          <li><a href="#/catalog?category=workspace">Workspace Systems</a></li>
+          <li><a href="#/catalog?category=decor">Minimal Decor</a></li>
+          <li><a href="#/catalog?category=lighting">Ambient Lighting</a></li>
+          <li><a href="#/catalog?category=tech-audio">Tech &amp; Audio</a></li>
+          <li><a href="#/catalog?category=edc-tools">EDC &amp; Utility</a></li>
+          <li><a href="#/catalog">All Collections</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer__col-title">Support</h3>
+        <ul class="footer__links">
+          <li><a href="#/">Shipping & Returns</a></li>
+          <li><a href="#/">Sustainability Commitment</a></li>
+          <li><a href="#/">Contact Our Team</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="footer__col-title">Newsletter</h3>
+        <p class="footer__brand-text" style="margin-bottom: var(--space-xs);">Subscribe to unlock special product previews and design journal essays.</p>
+        <div style="display: flex; gap: 0.5rem;">
+          <input type="email" placeholder="Your email" class="form-input" style="padding: 0.5rem 0.75rem; font-size: 0.85rem;" aria-label="Email Address for newsletter">
+          <button class="btn btn--primary" style="padding: 0.5rem 1rem; font-size: 0.85rem;" aria-label="Subscribe to newsletter">Join</button>
+        </div>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>&copy; 2026 TrendoraX Design Lab. All rights reserved. Designed for functional simplicity.</p>
+    </div>
+  </footer>
+
+  <!-- App Script module -->
+  <script type="module" src="app.js"></script>
+</body>
+</html>
